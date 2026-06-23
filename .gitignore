@@ -134,3 +134,9 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# CDK
+cdk.out
+orderflow-backend/dist
+orderflow-backend/init-db-response.json
+orderflow-backend/node_modules
